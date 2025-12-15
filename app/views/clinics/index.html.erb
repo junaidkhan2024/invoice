@@ -1,0 +1,29 @@
+<h1>Clinics#index</h1>
+
+<%= form_with(model: @docter, url: "/clinic", method: :post ) do |f| %>
+
+    <%= f.label :name %>
+    <%= f.text_field :name %> <br><br>
+
+    <%= f.label :speciality %>
+    <%= f.text_field :speciality %>
+
+    <hr>
+
+    <h3>Patient details </h3>
+
+    <%= f.fields_for :patients do |li| %>
+
+        <%= li.label :age %>
+        <%= li.number_field :age %><br><br>
+
+        <%= li.label :mob_num %>
+        <%= li.number_field :mob_num %><br><br>
+
+        <%= f.label :name %>
+        <%= f.text_field :name %> <br><br>
+
+    <% end %>
+
+    <%= f.submit %>
+<% end %>

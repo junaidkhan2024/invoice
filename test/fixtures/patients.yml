@@ -1,0 +1,13 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  name: MyString
+  age: 1
+  mob_num: 1
+  docter: one
+
+two:
+  name: MyString
+  age: 1
+  mob_num: 1
+  docter: two
